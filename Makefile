@@ -24,10 +24,10 @@ endif
 
 check-stock:
 	temporal workflow execute \
-	--namespace inventory \
-	--type CheckStockWorkflow \
-	--task-queue Inventory \
-	--input '{"sku":"WIDGET-1"}'
+		--namespace inventory \
+		--type CheckStockWorkflow \
+		--task-queue Inventory \
+		--input '{"sku":"WIDGET-1"}'
 .PHONY: check-stock
 
 new-order:
